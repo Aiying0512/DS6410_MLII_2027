@@ -93,8 +93,9 @@ This course requires the use of the following statistical and typesetting softwa
 
 4. **Bishop, C. M.**
    *Pattern Recognition and Machine Learning*
+   Free online: https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/
 
-5. Relevant review papers and tutorials provided throughout the semester
+6. Relevant review papers and tutorials provided throughout the semester
 
 ## Course Materials
 - [Course Schedule](schedule.md)
