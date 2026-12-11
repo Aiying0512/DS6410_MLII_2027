@@ -1,5 +1,5 @@
 # DS 6410: Machine Learning II — Methods and Applications
-**Spring 2026 | University of Virginia, School of Data Science**
+**Spring 2027 | University of Virginia, School of Data Science**
 
 ---
 
