@@ -3,7 +3,7 @@
 | Class | Date | Day | Topic | Reading | Notes | Question Set|
 |------:|------|-----|-------|---------------------|-------|-------|
 | - | Jan 18 | Mon | No class | | MLK Day | Pre-class survey [will be sent]|
-| 1 | Jan 20 | Wed | Introduction | Syllabus | Course overview; Review reading material; Q&A | |
+| 1 | Jan 20 | Wed | Course overview | Syllabus | Review reading material; Q&A | |
 | 2 | Jan 27 | Mon | Lecture 1. Overview of Supervised Learning | ESL Chap 2 | [Lec 1](slides/Lecture1.pdf) [slides](slides/Lecture1_slides.pdf) | |
 | 3 | Jan 27 | Wed | Lecture 2. Generalized Linear Models  | |  [Lec 2](slides/Lecture2.pdf)| |
 | 4 | Feb 1 | Mon | No inperson-class, Self-reading, homework & lab coding  |[Reading 1](slides/Reading_1.pdf) [Lab 1](slides/Lab1_selflearning.qmd) | [HW 1](assignments/HW1.pdf) -- Due 02/09 | |
