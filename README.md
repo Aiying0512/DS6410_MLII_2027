@@ -119,7 +119,9 @@ This course requires the use of the following statistical and typesetting softwa
 
 ---
 
-## Topics (Supervised Learning Part)
+## Topics (TBD)
+
+### Supervised Learning Part
 
 - Generalized Linear Models
 - Spline Regression and Additive Models
@@ -130,7 +132,7 @@ This course requires the use of the following statistical and typesetting softwa
 - Model Assessment (Cross-Validation, Bootstrapping)
 - Introduction to Neural Networks and Deep Learning
 
-## Topics (Unsupervised Learning Part)
+### Unsupervised Learning Part
 
 - **Dimensionality Reduction**
   - Principal Component Analysis (PCA)  
