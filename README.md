@@ -57,7 +57,9 @@ By the end of the semester, students will be able to:
 ## What to Expect
 
 - Homework approximately **every two weeks** (theory + coding)
+- Pre-Class Concept Review
 - Short in-class quizzes on fundamentals
+- Computational Lab Session
 - Course Project
 - Final Exam
 
