@@ -158,4 +158,4 @@ Collaboration is encouraged, but all submitted work must reflect the student’s
 
 ---
 
-**Last Updated:** January 2026
+**Last Updated:** Dec 2026
