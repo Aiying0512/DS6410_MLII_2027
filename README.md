@@ -109,12 +109,12 @@ This course requires the use of the following statistical and typesetting softwa
 
 | Component | Percentage |
 |---------|------------|
-| Homework Assignments | 20% |
-|Class Attendance| 10%|
-|In-class Mini-Presentations| 10% |
+| Homework Assignments | 25% |
+| Class Attendance| 5%|
+| In-class Mini-Presentations| 10% |
 | In-class Quizzes | 10% |
-| Course Project | 20% |
-| Final Oral Exam | 20% |
+| Course Project | 25% |
+| Final Exam | 25% |
 | **Total** | **100%** |
 
 ---
