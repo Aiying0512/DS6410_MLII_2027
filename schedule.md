@@ -2,7 +2,7 @@
 
 | Class | Date | Day | Topic | Reading | Notes | Question Set|
 |------:|------|-----|-------|---------------------|-------|-------|
-| - | Jan 18 | Mon | No class -- MLK Day | | [HW 0 Pre-class survey](https://claude.ai/artifact/BUQWfbJrtJkguWYfMvhzs3?sk=2Bi6z9djCdb6iWDQbU1Z7Q) Due 01/19| |
+| - | Jan 18 | Mon | No class -- MLK Day | | [HW 0 Pre-class survey](https://claude.ai/artifact/BUQWfbJrtJkguWYfMvhzs3?sk=2Bi6z9djCdb6iWDQbU1Z7Q) -- Due 01/19| |
 | 1 | Jan 20 | Wed | Course overview | Syllabus | Review reading material; Q&A | |
 | 2 | Jan 27 | Mon | Lecture 1. Overview of Supervised Learning | ESL Chap 2 | [Lec 1](slides/Lecture1.pdf) [slides](slides/Lecture1_slides.pdf) | |
 | 3 | Jan 27 | Wed | Lecture 2. Generalized Linear Models  | |  [Lec 2](slides/Lecture2.pdf)| |
