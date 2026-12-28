@@ -78,7 +78,7 @@ This course requires the use of the following statistical and typesetting softwa
 
 ## Learning Resources
 
-### Required Textbooks 
+### Textbooks 
 
 1. **Efron & Hastie** [CASI]
    *Computer Age Statistical Inference: Algorithms, Evidence, and Data Science*
@@ -110,12 +110,12 @@ This course requires the use of the following statistical and typesetting softwa
 
 | Component | Percentage |
 |---------|------------|
-| Homework Assignments | 25% |
+| Homework Assignments | 20% |
 | Class Attendance| 5%|
 | In-class Mini-Presentations| 10% |
 | In-class Quizzes | 10% |
 | Course Project | 25% |
-| Final Exam | 25% |
+| Final Exam | 30% |
 | **Total** | **100%** |
 
 ---
