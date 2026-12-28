@@ -118,6 +118,7 @@ This course requires the use of the following statistical and typesetting softwa
 | Final Exam | 30% |
 | **Total** | **100%** |
 
+Extra credits
 ---
 
 ## Topics (TBD)
