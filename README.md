@@ -162,7 +162,7 @@ Collaboration is encouraged, but all submitted work must reflect the student’s
 Unless indicated by the instructor, laptops, tablets, and phones are not allowed during classtime.
 
 ### Attendance
-Students must attend 20 class periods in order to be eligible for a passing grade. Two late arrivals will count as an absence.
+Students must attend 22 class periods in order to be eligible for a passing grade. Two late arrivals will count as an absence.
 
 
 ---
