@@ -6,9 +6,9 @@
 | 1 | Jan 20 | Wed | Course overview | [Syllabus](https://github.com/Aiying0512/DS6410_MLII_2027/blob/main/README.md) | Review reading material; Q&A | 
 | 2 | Jan 25 | Mon | Lecture 1. Overview of Supervised Learning | ESL Chap 2 | [Lec 1](slides/Lecture1.pdf) [slides](slides/Lecture1_slides.pdf) | 
 | 3 | Jan 27 | Wed | Revisit of ML I Final | [ML I Final Question](https://tgstewart.cloud/ml1/final-exam-2026.html) |  | 
-| 4 | Feb 1 | Mon | Lecture 2. Generalized Linear Models  | [Lec 2](slides/Lecture2.pdf),[Reading 1](slides/Reading_1.pdf) [Lab 1](slides/Lab1_selflearning.qmd) | [HW 1](assignments/HW1.pdf) -- Due 02/09 | 
-| 5 | Feb 3 | Wed |  Lab coding ([Lab 1-2](slides/Lab1-2.qmd)) & Zoom for Questions  |  | | 
-| 6 | Feb 8 | Mon | Lecture 3. Moving Beyond Linearity: Basis Expansion | ESL Chap 5 & ISLR Chap 7 | [Lec 3](slides/Lec3.pdf) [Supp Fig](slides/Lec3%20Figs.pptx) | 
+| 4 | Feb 1 | Mon | Lecture 2. Generalized Linear Models  | [Lec 2], [Lab 1](slides/Lab1_selflearning.qmd) | [HW 1] | 
+| 5 | Feb 3 | Wed |  Lab |  | | 
+| 6 | Feb 8 | Mon | Lecture 3. Moving Beyond Linearity: Basis Expansion | ESL Chap 5 & ISLR Chap 7 | [Lec 3]| 
 | 7 | Feb 10 | Wed | Lecture 4. Additive Models & Trees | ESL Chap 9 |  | 
 | 8 | Feb 15 | Mon | Lecture 5. Regularization and Sparsity: From Lasso to Structured Penalties | The paper list provided in Lec 5 | [Lec 5](slides/Lec%205.pdf), [In-class Quizz 1](Questions/Quiz1.pdf), HW1 Due | 
 | 9 | Feb 17 | Wed | Lecture 6. Regularization Part II: Parameter Tuning, Inference, and Extensions | The paper list provided in Lec 6 | [Lec 6](slides/Lec6.pdf), [HW 2](assignments/HW2.pdf) -- Due 03/02  | 
