@@ -3,7 +3,7 @@
 | Class | Date | Day | Topic | Reading | Notes | 
 |------:|------|-----|-------|---------------------|-------|
 | - | Jan 18 | Mon | No class -- MLK Day | | [HW 0 Pre-class survey](https://claude.ai/artifact/BUQWfbJrtJkguWYfMvhzs3?sk=2Bi6z9djCdb6iWDQbU1Z7Q) -- Due 01/20| 
-| 1 | Jan 20 | Wed | Course overview | [Syllabus](https://github.com/Aiying0512/DS6410_MLII_2027/blob/main/README.md) | Review reading material; Q&A | 
+| 1 | Jan 20 | Wed | Course overview | [Syllabus](https://github.com/Aiying0512/DS6410_MLII_2027/blob/main/README.md) | Review reading material | 
 | 2 | Jan 25 | Mon | Lecture 1. Overview of Supervised Learning | ESL Chap 2 | [Lec 1](slides/Lecture1.pdf) [slides](slides/Lecture1_slides.pdf) | 
 | 3 | Jan 27 | Wed | Revisit of ML I Final | [ML I Final Question](https://tgstewart.cloud/ml1/final-exam-2026.html) |  | 
 | 4 | Feb 1 | Mon | Lecture 2. Generalized Linear Models  | [Lec 2],  | [HW 1] | 
