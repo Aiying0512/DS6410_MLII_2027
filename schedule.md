@@ -6,19 +6,19 @@
 | 1 | Jan 20 | Wed | Course overview | [Syllabus](https://github.com/Aiying0512/DS6410_MLII_2027/blob/main/README.md) | Review reading material; Q&A | 
 | 2 | Jan 25 | Mon | Lecture 1. Overview of Supervised Learning | ESL Chap 2 | [Lec 1](slides/Lecture1.pdf) [slides](slides/Lecture1_slides.pdf) | 
 | 3 | Jan 27 | Wed | Revisit of ML I Final | [ML I Final Question](https://tgstewart.cloud/ml1/final-exam-2026.html) |  | 
-| 4 | Feb 1 | Mon | Lecture 2. Generalized Linear Models  | [Lec 2], [Lab 1](slides/Lab1_selflearning.qmd) | [HW 1] | 
+| 4 | Feb 1 | Mon | Lecture 2. Generalized Linear Models  | [Lec 2],  | [HW 1] | 
 | 5 | Feb 3 | Wed |  Lab |  | | 
 | 6 | Feb 8 | Mon | Lecture 3. Moving Beyond Linearity: Basis Expansion | ESL Chap 5 & ISLR Chap 7 | [Lec 3]| 
 | 7 | Feb 10 | Wed | Lecture 4. Additive Models & Trees | ESL Chap 9 |  | 
-| 8 | Feb 15 | Mon | Lecture 5. Regularization and Sparsity: From Lasso to Structured Penalties | The paper list provided in Lec 5 | [Lec 5](slides/Lec%205.pdf), [In-class Quizz 1](Questions/Quiz1.pdf), HW1 Due | 
-| 9 | Feb 17 | Wed | Lecture 6. Regularization Part II: Parameter Tuning, Inference, and Extensions | The paper list provided in Lec 6 | [Lec 6](slides/Lec6.pdf), [HW 2](assignments/HW2.pdf) -- Due 03/02  | 
-| 10 | Feb 22 | Mon | Lecture 7. Kernel Methods |  |  [Lec 7](slides/Lec7.pdf)| 
-| 11| Feb 24 | Wed | Lecture 8. Kernel Smoothing Methods & Other Kernel-based Methods |  |  [Lec 8](slides/Lec_8.pdf)| 
-| 12| Mar 1 | Mon | Lecture 9. Bagging & Random Forests |  |  [Lec 9](slides/Lec9.pdf)| 
-| 13| Mar 3 | Wed | [Midterm Project Initiation](slides/DS6410_Midterm_Project_Full_Assignment.pdf) | [Topic Summary](slides/DS6410_Midterm_Topic_Summary.pdf) [Topic 1](https://ashpublications.org/blood/article/140/12/1345/485817/Diagnosis-and-management-of-AML-in-adults-2022) [Topic 2](https://www.nature.com/articles/s41467-020-16732-5)| [In-class Quizz 2](Questions/Quiz2.pdf) [Grading Rubics](slides/DS6410_Midterm_Grading_Rubric.pdf)|  
+| 8 | Feb 15 | Mon | Lecture 5. Regularization and Sparsity: From Lasso to Structured Penalties | The paper list provided in Lec 5 | [Lec 5], HW1 Due | 
+| 9 | Feb 17 | Wed | Lecture 6. Regularization Part II: Parameter Tuning, Inference, and Extensions | The paper list provided in Lec 6 | [Lec 6], [HW 2]  | 
+| 10 | Feb 22 | Mon | Lecture 7. Kernel Methods |  |  [Lec 7]| 
+| 11| Feb 24 | Wed | Lecture 8. Kernel Smoothing Methods & Other Kernel-based Methods |  |  [Lec 8]| 
+| 12| Mar 1 | Mon | Lecture 9. Bagging & Random Forests |  |  [Lec 9]| 
+| 13| Mar 3 | Wed | [Midterm Project Initiation] | [Topic Summary] [Grading Rubics]|  
 | - | Mar 06 -- Mar 14|  | Spring Break, No class | |  | 
 | 14| Mar 15 | Mon | Lecture 10. Boosting  | XGBoost |  [Lec 10](slides/Lec10_Boosting.pdf)| 
-| 15| Mar 17 | Wed | Lecture 11. Empirical Bayes  | [Statistical Rethinking 02](https://www.youtube.com/watch?v=R1vcdhPBlXA&list=PLDcUM9US4XdPz-KxHM4XHt7uUVGWWVSus&index=2), ESL Chap 6 |  [Lec 11](slides/Lec11_EB.pdf), [HW3](assignments/HW3.pdf)-- Due 03/27| 
+| 15| Mar 17 | Wed | Lecture 11. Empirical Bayes  | [Statistical Rethinking 02](https://www.youtube.com/watch?v=R1vcdhPBlXA&list=PLDcUM9US4XdPz-KxHM4XHt7uUVGWWVSus&index=2), ESL Chap 6 |  [Lec 11], [HW3]| 
 | 16| Mar 22 | Mon | [Lab 2. Ensemble Learning](slides/Ensemble_Lab.Rmd)  |  |  | 
 | 17| Mar 24 | Wed | [Lab 3. Emipirical Bayes](slides/bayes_lab.Rmd)  |  |  | 
 | 18| Mar 29 | Mon | [Lecture 12. Neural Networks](slides/Lec12_Neural_Networks.pdf) | [Back Propogation](https://www.youtube.com/watch?v=gYpoJMlgyXA&t=824s) |  
