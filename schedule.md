@@ -4,7 +4,7 @@
 |------:|------|-----|-------|---------------------|-------|-------|
 | - | Jan 18 | Mon | No class -- MLK Day | | [HW 0 Pre-class survey](https://claude.ai/artifact/BUQWfbJrtJkguWYfMvhzs3?sk=2Bi6z9djCdb6iWDQbU1Z7Q) -- Due 01/20| |
 | 1 | Jan 20 | Wed | Course overview | [Syllabus](https://github.com/Aiying0512/DS6410_MLII_2027/blob/main/README.md) | Review reading material; Q&A | |
-| 2 | Jan 27 | Mon | Lecture 1. Overview of Supervised Learning | ESL Chap 2 | [Lec 1](slides/Lecture1.pdf) [slides](slides/Lecture1_slides.pdf) | |
+| 2 | Jan 25 | Mon | Lecture 1. Overview of Supervised Learning | ESL Chap 2 | [Lec 1](slides/Lecture1.pdf) [slides](slides/Lecture1_slides.pdf) | |
 | 3 | Jan 27 | Wed | Lecture 2. Generalized Linear Models  | |  [Lec 2](slides/Lecture2.pdf)| |
 | 4 | Feb 1 | Mon |   |[Reading 1](slides/Reading_1.pdf) [Lab 1](slides/Lab1_selflearning.qmd) | [HW 1](assignments/HW1.pdf) -- Due 02/09 | |
 | 5 | Feb 3 | Wed |  Lab coding ([Lab 1-2](slides/Lab1-2.qmd)) & Zoom for Questions  |  | | |
